@@ -1,0 +1,43 @@
+div 
+
+   .book-cover {
+    max-width: 250px;
+  height: auto;        /* ให้สัดส่วนไม่เพี้ยน */
+  display: block;       /* ป้องกันรูป overflow */
+  margin: 0 auto;       /* จัดกลางถ้าจำเป็น */
+}
+.text-column {
+  text-align: center;     /* จัดแนวนอนให้อยู่กึ่งกลาง */
+  vertical-align: middle; /* จัดแนวตั้งให้อยู่กึ่งกลาง */
+}
+
+   .box-1{
+    background-image: url(../images/bg.png)
+   }
+
+   .text-indent {
+  text-indent: 2em; /* หรือจะใช้หน่วยอื่น เช่น px ก็ได้ */
+}
+.sriracha-regular {
+  font-family: "Sriracha", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+  .playpen-sans-light {
+      font-family: 'Playpen Sans Thai', sans-serif; /* ใช้ฟอนต์ Playpen Sans Thai */
+      font-weight: 300; /* น้ำหนัก Light */
+    }
+    .playpen-sans-regular {
+      font-family: 'Playpen Sans Thai', sans-serif; /* ใช้ฟอนต์ Playpen Sans Thai */
+      font-weight: 400; /* น้ำหนัก Regular */
+    }
+
+.textcolor{
+  color: rgb(62, 172, 205);
+  text-shadow: 
+    3px 3px 0 #ffffff,  /* ขอบสีขาว */
+    -3px -3px 0 #ffffff,
+    3px -3px 0 #ffffff,
+    -3px 3px 0 #ffffff;
+}
